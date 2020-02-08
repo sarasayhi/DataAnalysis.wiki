@@ -1,5 +1,6 @@
 Linux常用命令 
 
+监听topic：/usr/lib/*/SERVICE-KAFKA-*/bin/kafka-console-consumer.sh --zookeeper localhost:2181 --topic topic名  
 df -hl 查看磁盘剩余空间  
 df -h 查看每个根路径的分区大小  
 du -sh [目录名] 返回该目录的大小  
